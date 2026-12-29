@@ -30,7 +30,6 @@ class FileManagerServiceProvider extends PackageServiceProvider
         $package
             ->name('file-manager')
             ->hasConfigFile()
-            ->hasRoute('web')
             ->hasViews()
             ->hasMigrations([
                 '2025_01_09_000001_create_media_metadata_table',
